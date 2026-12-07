@@ -26,12 +26,13 @@ Git version will need to be 2.0.0 or higher for Git LFS. To install, use this co
 conda install -n littx-git-lfs -c conda-forge "git>=2"
 ```
 
-Download adapter weights:
+Download adapter weights and then exist the environment:
 
 ```bash
 git lfs install --local
 git lfs pull
 ls -lh checkpoints/qwen3-focal-seed42/epoch-3/adapter_model.safetensors
+conda deactivate
 ```
 
 ### One-time setup
