@@ -13,6 +13,27 @@ cd RelationClassification_ClassProject
 git lfs pull
 ```
 
+If `git lfs pull` returns `git: 'lfs' is not a git command`, run the following to create a small separate environment:
+
+```bash
+conda create -n littx-git-lfs -c conda-forge git-lfs
+conda activate littx-git-lfs
+```
+
+Git version will need to be 2.0.0 or higher for Git LFS. To install, use this command:
+
+```bash
+conda install -n littx-git-lfs -c conda-forge "git>=2"
+```
+
+Download adapter weights:
+
+```bash
+git lfs install --local
+git lfs pull
+ls -lh checkpoints/qwen3-focal-seed42/epoch-3/adapter_model.safetensors
+```
+
 ### One-time setup
 
 After downloading the repo for the first time, to set up the environment on Cheaha, run the following only once:
