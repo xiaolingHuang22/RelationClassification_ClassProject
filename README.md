@@ -1,4 +1,4 @@
-# LitTx relation classification with Qwen3 and BioBart
+# LitTx relation classification with Qwen3 (decoder-only) and BioBart (encoder-decoder)
 
 This project uses the dataset from the paper ["LitTx: A New Treatment Relation Extraction Dataset"](https://github.com/bionlproc/LitTx_dataset). The decoder-only model is [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B), and the encoder-decoder model is [BioBART-v2-large](https://huggingface.co/GanjinZero/biobart-v2-large).
 
@@ -154,4 +154,14 @@ To evaluate a selected trained model on the test split, set `--run-dir` to the m
 ```bash
 littx_python -m decoder_project.run eval --run-dir runs/qwen3-lora --split test \
   --output runs/qwen3-lora-test.json
+```
+
+## 4. Qwen3 focal loss checkpoint
+
+This branch contains a packaged adapter of the fine-tuned Qwen3 model trained with focal loss. To directly use this checkpoint for evaluation, ran the following:
+
+```bash
+littx_python -m decoder_project.run eval \
+  --run-dir checkpoints/qwen3-focal-seed42 \
+  --split test --output runs/submission-focal-test.json
 ```
