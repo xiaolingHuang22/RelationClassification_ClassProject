@@ -1,0 +1,73 @@
+{
+  "checkpoint": "epoch-3",
+  "micro_precision": 0.7925925925925926,
+  "micro_recall": 0.7181208053691275,
+  "micro_f1": 0.7535211267605634,
+  "macro_f1": 0.7649556595289323,
+  "per_class": {
+    "treats": {
+      "precision": 0.8444444444444444,
+      "recall": 0.7755102040816326,
+      "f1": 0.8085106382978723,
+      "support": 98
+    },
+    "conditional_treatment": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5957446808510638,
+      "f1": 0.6292134831460674,
+      "support": 47
+    },
+    "negative_treatment": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 4
+    },
+    "other": {
+      "precision": 0.8068965517241379,
+      "recall": 0.8931297709923665,
+      "f1": 0.8478260869565217,
+      "support": 131
+    }
+  },
+  "label_order": [
+    "treats",
+    "conditional_treatment",
+    "negative_treatment",
+    "other"
+  ],
+  "confusion_matrix": [
+    [
+      76,
+      8,
+      0,
+      14
+    ],
+    [
+      6,
+      28,
+      0,
+      13
+    ],
+    [
+      0,
+      0,
+      3,
+      1
+    ],
+    [
+      8,
+      6,
+      0,
+      117
+    ]
+  ],
+  "loss": 0.5611775786748954,
+  "model_calibration": {
+    "brier_score": 0.3016875088214874,
+    "top_label_ece": 0.06308385304042272,
+    "ece_bins": 10
+  },
+  "epoch": 3,
+  "train_loss": 0.27306566442846375
+}
